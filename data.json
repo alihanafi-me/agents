@@ -1,8 +1,8 @@
 {
   "source": {
-    "intelligence_index_version": "5.0.1",
-    "verified_on": "2026-11-19",
-    "updated_on": "2026-11-19"
+    "intelligence_index_version": "5.0.2",
+    "verified_on": "2026-11-25",
+    "updated_on": "2026-11-25"
   },
   "exponents": {
     "light": 2,
@@ -11,7 +11,7 @@
   "models": [
     {
       "name": "kimi k3.1 pro",
-      "intelligence": 46,
+      "intelligence": 47,
       "cost_per_task": 3.68
     },
     {
@@ -41,8 +41,8 @@
     },
     {
       "name": "gemini 4 argon high",
-      "intelligence": 50,
-      "cost_per_task": 4.97
+      "intelligence": 51,
+      "cost_per_task": 9.95
     },
     {
       "name": "muse wonder max",
@@ -96,7 +96,7 @@
     },
     {
       "name": "claude sonnet 5.5 high",
-      "intelligence": 42,
+      "intelligence": 41,
       "cost_per_task": 1.64
     },
     {
@@ -106,7 +106,7 @@
     },
     {
       "name": "claude haiku 5.5 max",
-      "intelligence": 36,
+      "intelligence": 37,
       "cost_per_task": 0.41
     },
     {
@@ -146,7 +146,7 @@
     },
     {
       "name": "gpt 6.1 terra high",
-      "intelligence": 42,
+      "intelligence": 43,
       "cost_per_task": 0.26
     },
     {
@@ -186,7 +186,7 @@
     },
     {
       "name": "claude opus 5.5 xhigh",
-      "intelligence": 57,
+      "intelligence": 58,
       "cost_per_task": 6.05
     },
     {
@@ -301,8 +301,8 @@
     },
     {
       "name": "qwen 3.8 27b medium",
-      "intelligence": 17,
-      "cost_per_task": 2.16
+      "intelligence": 18,
+      "cost_per_task": 2.27
     },
     {
       "name": "qwen 3.8 27b low",
@@ -311,7 +311,7 @@
     },
     {
       "name": "deepseek v4.1 flash 1017 max",
-      "intelligence": 33,
+      "intelligence": 32,
       "cost_per_task": 0.6
     },
     {
@@ -347,7 +347,7 @@
     {
       "name": "gemini 4 argon medium",
       "intelligence": 48,
-      "cost_per_task": 4.31
+      "cost_per_task": 8.63
     },
     {
       "name": "qwen 4 max",
@@ -361,7 +361,7 @@
     },
     {
       "name": "gpt 6.2 sol medium",
-      "intelligence": 53,
+      "intelligence": 52,
       "cost_per_task": 0.41
     },
     {
@@ -406,7 +406,7 @@
     },
     {
       "name": "gemini 4 neon xhigh",
-      "intelligence": 61,
+      "intelligence": 62,
       "cost_per_task": 6.44
     },
     {
