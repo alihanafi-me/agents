@@ -48,7 +48,7 @@ Current exponent: `10`
 | 35 | claude fable 5.2 max | 🥇 65 | 26.54 | 50.7m |
 | 36 | claude opus 5.5 high | 52 | 3.46 | 41.8m |
 | 37 | gpt 6.1 terra medium | 38 | 0.17 | 36.9m |
-| 38 | gemini 4 neon low | 44 | 0.75 | 36.3m |
+| 38 | gemini 4 neon low | 44 | 0.88 | 30.9m |
 | 39 | gemini 4 carbon low | 54 | 7.19 | 29.3m |
 | 40 | claude opus 5.5 medium | 48 | 2.45 | 26.5m |
 | 41 | muse ember max | 36 | 0.14 | 26.1m |
@@ -56,10 +56,10 @@ Current exponent: `10`
 | 43 | claude sonnet 5.5 xhigh | 50 | 4.09 | 23.9m |
 | 44 | gpt 6.1 sol low | 35 | 0.16 | 17.2m |
 | 45 | muse ember xhigh | 34 | 0.12 | 17.2m |
-| 46 | gemini 4 hydrogen medium | 41 | 0.8 | 16.8m |
-| 47 | gpt 6 astra low | 43 | 1.42 | 15.2m |
-| 48 | kimi k3.1 pro | 47 | 3.68 | 14.3m |
-| 49 | gemini 4 argon high | 51 | 9.95 | 12m |
+| 46 | gemini 4 argon high | 51 | 7.06 | 16.9m |
+| 47 | gemini 4 hydrogen medium | 41 | 0.8 | 16.8m |
+| 48 | gpt 6 astra low | 43 | 1.42 | 15.2m |
+| 49 | kimi k3.1 pro | 47 | 3.68 | 14.3m |
 | 50 | claude haiku 5.5 max | 37 | 0.41 | 11.7m |
 | 51 | claude haiku 5.5 xhigh | 35 | 0.25 | 11m |
 | 52 | claude fable 5.1 xhigh | 50 | 10.85 | 9m |
@@ -81,7 +81,7 @@ Current exponent: `10`
 | 68 | claude haiku 5.5 medium | 25 | 0.09 | 1.1m |
 | 69 | claude sonnet 5.5 medium | 31 | 0.78 | 1.1m |
 | 70 | deepseek v4.1 flash 1017 high | 29 | 0.46 | 914.6k |
-| 71 | gemini 4 hydrogen low | 27 | 0.29 | 710k |
+| 71 | gemini 4 hydrogen low | 27 | 0.37 | 556.5k |
 | 72 | grok 4.7 high | 35 | 6.18 | 446.4k |
 | 73 | gpt 6 luna xhigh | 23 | 0.1 | 414.3k |
 | 74 | grok 4.7 xhigh | 35 | 7.77 | 355k |
@@ -91,7 +91,7 @@ Current exponent: `10`
 | 78 | claude haiku 5.5 low | 19 | 🥈 0.04 | 153.3k |
 | 79 | gpt 6 luna medium | 18 | 🥈 0.04 | 89.3k |
 | 80 | qwen 3.8 27b xhigh | 20 | 3.53 | 2.9k |
-| 81 | qwen 3.8 27b medium | 18 | 2.27 | 1.6k |
+| 81 | qwen 3.8 27b medium | 18 | 2.51 | 1.4k |
 | 82 | gpt 6 luna low | 10 | 🥇 0.01 | 1k |
 | 83 | qwen 3.8 27b low | 16 | 1.91 | 576 |
 
@@ -129,11 +129,11 @@ Current exponent: `2`
 | 26 | gpt 6.2 sol max | 57 | 1.01 | 3.2k |
 | 27 | gpt 6.2 astra low | 46 | 0.66 | 3.2k |
 | 28 | gpt 6.1 terra max | 51 | 0.96 | 2.7k |
-| 29 | gemini 4 neon low | 44 | 0.75 | 2.6k |
-| 30 | gemini 4 hydrogen low | 27 | 0.29 | 2.5k |
-| 31 | gpt 6.1 sol max | 55 | 1.27 | 2.4k |
-| 32 | gemini 4 hydrogen medium | 41 | 0.8 | 2.1k |
-| 33 | gpt 6.2 astra medium | 57 | 1.62 | 2k |
+| 29 | gpt 6.1 sol max | 55 | 1.27 | 2.4k |
+| 30 | gemini 4 neon low | 44 | 0.88 | 2.2k |
+| 31 | gemini 4 hydrogen medium | 41 | 0.8 | 2.1k |
+| 32 | gpt 6.2 astra medium | 57 | 1.62 | 2k |
+| 33 | gemini 4 hydrogen low | 27 | 0.37 | 2k |
 | 34 | deepseek v4.1 flash 1017 high | 29 | 0.46 | 1.8k |
 | 35 | gpt 6.2 astra high | 🥉 60 | 2.07 | 1.7k |
 | 36 | deepseek v4.1 flash 1017 max | 32 | 0.6 | 1.7k |
@@ -166,23 +166,23 @@ Current exponent: `2`
 | 63 | claude fable 5.2 high | 🥈 62 | 9.08 | 423 |
 | 64 | gemini 4 carbon low | 54 | 7.19 | 406 |
 | 65 | muse wonder high | 41 | 4.56 | 369 |
-| 66 | claude opus 5.5 max | 59 | 10.04 | 347 |
-| 67 | claude fable 5.1 low | 39 | 4.47 | 340 |
-| 68 | claude fable 5.1 medium | 43 | 5.56 | 333 |
-| 69 | grok 4.7 low | 31 | 2.92 | 329 |
-| 70 | claude sonnet 5.5 max | 55 | 10.02 | 302 |
-| 71 | claude fable 5.1 high | 47 | 7.54 | 293 |
-| 72 | muse wonder max | 44 | 6.95 | 279 |
-| 73 | gemini 4 argon medium | 48 | 8.63 | 267 |
-| 74 | gemini 4 argon high | 51 | 9.95 | 261 |
+| 66 | gemini 4 argon high | 51 | 7.06 | 368 |
+| 67 | claude opus 5.5 max | 59 | 10.04 | 347 |
+| 68 | claude fable 5.1 low | 39 | 4.47 | 340 |
+| 69 | claude fable 5.1 medium | 43 | 5.56 | 333 |
+| 70 | grok 4.7 low | 31 | 2.92 | 329 |
+| 71 | claude sonnet 5.5 max | 55 | 10.02 | 302 |
+| 72 | claude fable 5.1 high | 47 | 7.54 | 293 |
+| 73 | muse wonder max | 44 | 6.95 | 279 |
+| 74 | gemini 4 argon medium | 48 | 8.63 | 267 |
 | 75 | claude fable 5.2 xhigh | 🥈 62 | 14.83 | 259 |
 | 76 | claude fable 5.1 xhigh | 50 | 10.85 | 230 |
 | 77 | grok 4.7 high | 35 | 6.18 | 198 |
 | 78 | claude fable 5.1 max | 49 | 12.99 | 185 |
 | 79 | claude fable 5.2 max | 🥇 65 | 26.54 | 159 |
 | 80 | grok 4.7 xhigh | 35 | 7.77 | 158 |
-| 81 | qwen 3.8 27b medium | 18 | 2.27 | 143 |
-| 82 | qwen 3.8 27b low | 16 | 1.91 | 134 |
+| 81 | qwen 3.8 27b low | 16 | 1.91 | 134 |
+| 82 | qwen 3.8 27b medium | 18 | 2.51 | 129 |
 | 83 | qwen 3.8 27b xhigh | 20 | 3.53 | 113 |
 
 ## Where the Numbers Come From
@@ -192,9 +192,9 @@ It benchmarks AI models and reports measures such as intelligence, speed, and co
 Its Intelligence Index combines multiple evaluations into a weighted measure of model capability;
 see its [intelligence benchmarking methodology](https://artificialanalysis.ai/methodology/intelligence-benchmarking) for the benchmark definitions and weighting.
 
-Data snapshot: Artificial Analysis Intelligence Index **v5.0.2**, full snapshot last verified on **2026-11-25**.
+Data snapshot: Artificial Analysis Intelligence Index **v5.0.2**, full snapshot last verified on **2026-12-02**.
 
-Latest model additions or value updates: **2026-11-25**.
+Latest model additions or value updates: **2026-12-02**.
 
 Intelligence is recorded at the source's displayed precision (a whole number), and Cost per task is recorded in **USD**, rounded to two decimal places.
 Cost per task is the weighted average cost of running one Intelligence Index task, not a price per million tokens or a quote for your own workload.

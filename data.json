@@ -1,8 +1,8 @@
 {
   "source": {
     "intelligence_index_version": "5.0.2",
-    "verified_on": "2026-11-25",
-    "updated_on": "2026-11-25"
+    "verified_on": "2026-12-02",
+    "updated_on": "2026-12-02"
   },
   "exponents": {
     "light": 2,
@@ -42,7 +42,7 @@
     {
       "name": "gemini 4 argon high",
       "intelligence": 51,
-      "cost_per_task": 9.95
+      "cost_per_task": 7.06
     },
     {
       "name": "muse wonder max",
@@ -302,7 +302,7 @@
     {
       "name": "qwen 3.8 27b medium",
       "intelligence": 18,
-      "cost_per_task": 2.27
+      "cost_per_task": 2.51
     },
     {
       "name": "qwen 3.8 27b low",
@@ -342,7 +342,7 @@
     {
       "name": "gemini 4 hydrogen low",
       "intelligence": 27,
-      "cost_per_task": 0.29
+      "cost_per_task": 0.37
     },
     {
       "name": "gemini 4 argon medium",
@@ -422,7 +422,7 @@
     {
       "name": "gemini 4 neon low",
       "intelligence": 44,
-      "cost_per_task": 0.75
+      "cost_per_task": 0.88
     }
   ]
 }
