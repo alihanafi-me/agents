@@ -450,11 +450,6 @@
       "cost_per_task": 6.13
     },
     {
-      "name": "gpt 6.3 astra persistent",
-      "intelligence": 63,
-      "cost_per_task": 18.53
-    },
-    {
       "name": "muse ember 1.1 max",
       "intelligence": 41,
       "cost_per_task": 0.0773
