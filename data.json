@@ -1,8 +1,8 @@
 {
   "source": {
     "intelligence_index_version": "5.0.2",
-    "verified_on": "2026-12-02",
-    "updated_on": "2026-12-02"
+    "verified_on": "2026-12-12",
+    "updated_on": "2026-12-12"
   },
   "exponents": {
     "light": 2,
@@ -37,7 +37,7 @@
     {
       "name": "gpt 6 astra max",
       "intelligence": 57,
-      "cost_per_task": 6.24
+      "cost_per_task": 7.09
     },
     {
       "name": "gemini 4 argon high",
@@ -57,7 +57,7 @@
     {
       "name": "gpt 6.1 sol max",
       "intelligence": 55,
-      "cost_per_task": 1.27
+      "cost_per_task": 1.46
     },
     {
       "name": "claude opus 5.5 medium",
@@ -72,17 +72,17 @@
     {
       "name": "gpt 6 astra high",
       "intelligence": 55,
-      "cost_per_task": 3.24
+      "cost_per_task": 3.45
     },
     {
       "name": "gpt 6.1 sol high",
       "intelligence": 50,
-      "cost_per_task": 0.59
+      "cost_per_task": 0.64
     },
     {
       "name": "gpt 6 astra medium",
       "intelligence": 52,
-      "cost_per_task": 2.73
+      "cost_per_task": 3.0
     },
     {
       "name": "claude fable 5.1 medium",
@@ -92,7 +92,7 @@
     {
       "name": "gpt 6.1 sol medium",
       "intelligence": 46,
-      "cost_per_task": 0.36
+      "cost_per_task": 0.38
     },
     {
       "name": "claude sonnet 5.5 high",
@@ -102,12 +102,12 @@
     {
       "name": "grok 4.7 xhigh",
       "intelligence": 35,
-      "cost_per_task": 7.77
+      "cost_per_task": 12.43
     },
     {
       "name": "claude haiku 5.5 max",
       "intelligence": 37,
-      "cost_per_task": 0.41
+      "cost_per_task": 1.87
     },
     {
       "name": "claude sonnet 5.5 medium",
@@ -117,27 +117,27 @@
     {
       "name": "gpt 6 luna max",
       "intelligence": 28,
-      "cost_per_task": 0.15
+      "cost_per_task": 0.2
     },
     {
       "name": "claude haiku 5.5 high",
       "intelligence": 30,
-      "cost_per_task": 0.16
+      "cost_per_task": 0.66
     },
     {
       "name": "claude haiku 5.5 medium",
       "intelligence": 25,
-      "cost_per_task": 0.09
+      "cost_per_task": 0.34
     },
     {
       "name": "gpt 6 luna high",
       "intelligence": 21,
-      "cost_per_task": 0.07
+      "cost_per_task": 0.0845
     },
     {
       "name": "gpt 6 luna medium",
       "intelligence": 18,
-      "cost_per_task": 0.04
+      "cost_per_task": 0.0459
     },
     {
       "name": "gpt 6.1 terra medium",
@@ -172,7 +172,7 @@
     {
       "name": "muse ember max",
       "intelligence": 36,
-      "cost_per_task": 0.14
+      "cost_per_task": 0.18
     },
     {
       "name": "gemini 4 carbon medium",
@@ -207,17 +207,17 @@
     {
       "name": "claude haiku 5.5 xhigh",
       "intelligence": 35,
-      "cost_per_task": 0.25
+      "cost_per_task": 1.09
     },
     {
       "name": "gpt 6 astra xhigh",
       "intelligence": 55,
-      "cost_per_task": 3.66
+      "cost_per_task": 3.91
     },
     {
       "name": "gpt 6.1 sol xhigh",
       "intelligence": 52,
-      "cost_per_task": 0.76
+      "cost_per_task": 0.85
     },
     {
       "name": "gpt 6.1 terra xhigh",
@@ -227,12 +227,12 @@
     {
       "name": "gpt 6 luna xhigh",
       "intelligence": 23,
-      "cost_per_task": 0.1
+      "cost_per_task": 0.14
     },
     {
       "name": "muse ember xhigh",
       "intelligence": 34,
-      "cost_per_task": 0.12
+      "cost_per_task": 0.15
     },
     {
       "name": "claude opus 5.5 low",
@@ -257,27 +257,27 @@
     {
       "name": "claude haiku 5.5 low",
       "intelligence": 19,
-      "cost_per_task": 0.04
+      "cost_per_task": 0.12
     },
     {
       "name": "gpt 6 astra low",
       "intelligence": 43,
-      "cost_per_task": 1.42
+      "cost_per_task": 1.54
     },
     {
       "name": "gpt 6.1 sol low",
       "intelligence": 35,
-      "cost_per_task": 0.16
+      "cost_per_task": 0.17
     },
     {
       "name": "gpt 6.1 terra low",
       "intelligence": 29,
-      "cost_per_task": 0.07
+      "cost_per_task": 0.0713
     },
     {
       "name": "gpt 6 luna low",
       "intelligence": 10,
-      "cost_per_task": 0.01
+      "cost_per_task": 0.0056
     },
     {
       "name": "gemini 4 carbon low",
@@ -287,12 +287,12 @@
     {
       "name": "grok 4.7 high",
       "intelligence": 35,
-      "cost_per_task": 6.18
+      "cost_per_task": 9.39
     },
     {
       "name": "grok 4.7 low",
       "intelligence": 31,
-      "cost_per_task": 2.92
+      "cost_per_task": 3.72
     },
     {
       "name": "qwen 3.8 27b xhigh",
@@ -423,6 +423,71 @@
       "name": "gemini 4 neon low",
       "intelligence": 44,
       "cost_per_task": 0.88
+    },
+    {
+      "name": "gpt 6.3 astra low",
+      "intelligence": 43,
+      "cost_per_task": 0.39
+    },
+    {
+      "name": "gpt 6.3 astra medium",
+      "intelligence": 57,
+      "cost_per_task": 1.01
+    },
+    {
+      "name": "gpt 6.3 astra high",
+      "intelligence": 61,
+      "cost_per_task": 1.95
+    },
+    {
+      "name": "gpt 6.3 astra xhigh",
+      "intelligence": 62,
+      "cost_per_task": 2.74
+    },
+    {
+      "name": "gpt 6.3 astra max",
+      "intelligence": 64,
+      "cost_per_task": 6.13
+    },
+    {
+      "name": "gpt 6.3 astra persistent",
+      "intelligence": 63,
+      "cost_per_task": 18.53
+    },
+    {
+      "name": "muse ember 1.1 max",
+      "intelligence": 41,
+      "cost_per_task": 0.0773
+    },
+    {
+      "name": "minimax m4 low",
+      "intelligence": 40,
+      "cost_per_task": 1.32
+    },
+    {
+      "name": "minimax m4 medium",
+      "intelligence": 41,
+      "cost_per_task": 1.43
+    },
+    {
+      "name": "minimax m4 high",
+      "intelligence": 40,
+      "cost_per_task": 1.57
+    },
+    {
+      "name": "minimax m4 xhigh",
+      "intelligence": 42,
+      "cost_per_task": 1.81
+    },
+    {
+      "name": "minimax m4 max",
+      "intelligence": 47,
+      "cost_per_task": 1.74
+    },
+    {
+      "name": "amazon ergo",
+      "intelligence": 38,
+      "cost_per_task": 1.67
     }
   ]
 }

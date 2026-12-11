@@ -105,12 +105,12 @@ Non-reasoning variants are excluded from these rankings.
         sections.append("\n".join(lines))
     sections.append(f"""## Where the Numbers Come From
 
-[Artificial Analysis](https://artificialanalysis.ai/models) is the source of the Intelligence and Cost per task inputs in these tables.
+The [Artificial Analysis model leaderboard](https://artificialanalysis.ai/leaderboards/models) is the source of the Intelligence and Cost per task inputs in these tables.
 It benchmarks AI models and reports measures such as intelligence, speed, and cost.
 Its Intelligence Index combines multiple evaluations into a weighted measure of model capability;
 see its [intelligence benchmarking methodology](https://artificialanalysis.ai/methodology/intelligence-benchmarking) for the benchmark definitions and weighting.
 
-{snapshot_note}Intelligence is recorded at the source's displayed precision (a whole number), and Cost per task is recorded in **USD**, rounded to two decimal places.
+{snapshot_note}Intelligence and Cost per task in **USD** are recorded at the precision displayed on the leaderboard.
 Cost per task is the weighted average cost of running one Intelligence Index task, not a price per million tokens or a quote for your own workload.
 When the index changes its evaluations or weights, both Intelligence and Cost per task can change even if API token prices stay the same.
 Compare models within the same index version; scores from different versions are not directly comparable.
