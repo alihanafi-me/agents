@@ -60,51 +60,44 @@ Current exponent: `10`
 | 47 | claude opus 5.5 medium | 48 | 2.45 | 26.5m |
 | 48 | claude sonnet 5.5 max | 55 | 10.02 | 25.3m |
 | 49 | claude sonnet 5.5 xhigh | 50 | 4.09 | 23.9m |
-| 50 | muse ember max | 36 | 0.18 | 20.3m |
-| 51 | gemini 4 argon high | 51 | 7.06 | 16.9m |
-| 52 | gemini 4 hydrogen medium | 41 | 0.8 | 16.8m |
-| 53 | gpt 6.1 sol low | 35 | 0.17 | 16.2m |
-| 54 | deepseek v4.1 flash 1214 max | 41 | 0.86 | 15.6m |
-| 55 | kimi k3.1 pro | 47 | 3.68 | 14.3m |
-| 56 | gpt 6 astra low | 43 | 1.54 | 14m |
-| 57 | muse ember xhigh | 34 | 0.15 | 13.8m |
-| 58 | minimax m4 xhigh | 42 | 1.81 | 9.4m |
-| 59 | minimax m4 medium | 41 | 1.43 | 9.4m |
-| 60 | claude fable 5.1 xhigh | 50 | 10.85 | 9m |
-| 61 | claude sonnet 5.5 high | 41 | 1.64 | 8.2m |
-| 62 | minimax m4 low | 40 | 1.32 | 7.9m |
-| 63 | gemini 4 argon medium | 48 | 8.63 | 7.5m |
-| 64 | claude fable 5.1 high | 47 | 7.54 | 7m |
-| 65 | minimax m4 high | 40 | 1.57 | 6.7m |
-| 66 | qwen 4 max | 43 | 3.27 | 6.6m |
-| 67 | claude fable 5.1 max | 49 | 12.99 | 6.1m |
-| 68 | gpt 6.1 terra low | 29 | 🥉 0.0713 | 5.9m |
-| 69 | muse wonder max | 44 | 6.95 | 3.9m |
-| 70 | claude fable 5.1 medium | 43 | 5.56 | 3.9m |
-| 71 | amazon ergo | 38 | 1.67 | 3.8m |
-| 72 | muse wonder high | 41 | 4.56 | 2.9m |
-| 73 | claude opus 5.5 low | 35 | 0.98 | 2.8m |
-| 74 | claude haiku 5.5 max | 37 | 1.87 | 2.6m |
-| 75 | claude haiku 5.5 xhigh | 35 | 1.09 | 2.5m |
-| 76 | claude fable 5.1 low | 39 | 4.47 | 1.8m |
-| 77 | mimo v2.6 flash | 27 | 0.13 | 1.6m |
-| 78 | gpt 6 luna max | 28 | 0.2 | 1.5m |
-| 79 | claude sonnet 5.5 medium | 31 | 0.78 | 1.1m |
-| 80 | claude haiku 5.5 high | 30 | 0.66 | 894.7k |
-| 81 | gemini 4 hydrogen low | 27 | 0.37 | 556.5k |
-| 82 | gpt 6 luna xhigh | 23 | 0.14 | 295.9k |
-| 83 | grok 4.7 high | 35 | 9.39 | 293.8k |
-| 84 | claude haiku 5.5 medium | 25 | 0.34 | 280.5k |
-| 85 | claude sonnet 5.5 low | 26 | 0.51 | 276.8k |
-| 86 | grok 4.7 xhigh | 35 | 12.43 | 221.9k |
-| 87 | grok 4.7 low | 31 | 3.72 | 220.3k |
-| 88 | gpt 6 luna high | 21 | 0.0845 | 197.4k |
-| 89 | gpt 6 luna medium | 18 | 🥈 0.0459 | 77.8k |
-| 90 | claude haiku 5.5 low | 19 | 0.12 | 51.1k |
-| 91 | qwen 3.8 27b xhigh | 20 | 3.53 | 2.9k |
-| 92 | gpt 6 luna low | 10 | 🥇 0.0056 | 1.8k |
-| 93 | qwen 3.8 27b medium | 18 | 2.51 | 1.4k |
-| 94 | qwen 3.8 27b low | 16 | 1.91 | 576 |
+| 50 | gemini 4 argon high | 51 | 7.06 | 16.9m |
+| 51 | gemini 4 hydrogen medium | 41 | 0.8 | 16.8m |
+| 52 | gpt 6.1 sol low | 35 | 0.17 | 16.2m |
+| 53 | deepseek v4.1 flash 1214 max | 41 | 0.86 | 15.6m |
+| 54 | kimi k3.1 pro | 47 | 3.68 | 14.3m |
+| 55 | gpt 6 astra low | 43 | 1.54 | 14m |
+| 56 | minimax m4 xhigh | 42 | 1.81 | 9.4m |
+| 57 | minimax m4 medium | 41 | 1.43 | 9.4m |
+| 58 | claude sonnet 5.5 high | 41 | 1.64 | 8.2m |
+| 59 | minimax m4 low | 40 | 1.32 | 7.9m |
+| 60 | gemini 4 argon medium | 48 | 8.63 | 7.5m |
+| 61 | minimax m4 high | 40 | 1.57 | 6.7m |
+| 62 | qwen 4 max | 43 | 3.27 | 6.6m |
+| 63 | gpt 6.1 terra low | 29 | 🥉 0.0713 | 5.9m |
+| 64 | muse wonder max | 44 | 6.95 | 3.9m |
+| 65 | amazon ergo | 38 | 1.67 | 3.8m |
+| 66 | muse wonder high | 41 | 4.56 | 2.9m |
+| 67 | claude opus 5.5 low | 35 | 0.98 | 2.8m |
+| 68 | claude haiku 5.5 max | 37 | 1.87 | 2.6m |
+| 69 | claude haiku 5.5 xhigh | 35 | 1.09 | 2.5m |
+| 70 | mimo v2.6 flash | 27 | 0.13 | 1.6m |
+| 71 | gpt 6 luna max | 28 | 0.2 | 1.5m |
+| 72 | claude sonnet 5.5 medium | 31 | 0.78 | 1.1m |
+| 73 | claude haiku 5.5 high | 30 | 0.66 | 894.7k |
+| 74 | gemini 4 hydrogen low | 27 | 0.37 | 556.5k |
+| 75 | gpt 6 luna xhigh | 23 | 0.14 | 295.9k |
+| 76 | grok 4.7 high | 35 | 9.39 | 293.8k |
+| 77 | claude haiku 5.5 medium | 25 | 0.34 | 280.5k |
+| 78 | claude sonnet 5.5 low | 26 | 0.51 | 276.8k |
+| 79 | grok 4.7 xhigh | 35 | 12.43 | 221.9k |
+| 80 | grok 4.7 low | 31 | 3.72 | 220.3k |
+| 81 | gpt 6 luna high | 21 | 0.0845 | 197.4k |
+| 82 | gpt 6 luna medium | 18 | 🥈 0.0459 | 77.8k |
+| 83 | claude haiku 5.5 low | 19 | 0.12 | 51.1k |
+| 84 | qwen 3.8 27b xhigh | 20 | 3.53 | 2.9k |
+| 85 | gpt 6 luna low | 10 | 🥇 0.0056 | 1.8k |
+| 86 | qwen 3.8 27b medium | 18 | 2.51 | 1.4k |
+| 87 | qwen 3.8 27b low | 16 | 1.91 | 576 |
 
 ## Light Tasks
 
@@ -117,95 +110,88 @@ Current exponent: `2`
 | 🥉 3 | gpt 6.1 terra low | 29 | 🥉 0.0713 | 11.8k |
 | 4 | gpt 6.2 sol low | 41 | 0.18 | 9.3k |
 | 5 | gpt 6.1 terra medium | 38 | 0.17 | 8.5k |
-| 6 | muse ember xhigh | 34 | 0.15 | 7.7k |
-| 7 | gpt 6.1 sol low | 35 | 0.17 | 7.2k |
-| 8 | muse ember max | 36 | 0.18 | 7.2k |
-| 9 | gpt 6.1 terra high | 43 | 0.26 | 7.1k |
-| 10 | gpt 6 luna medium | 18 | 🥈 0.0459 | 7.1k |
-| 11 | gpt 6.2 sol medium | 52 | 0.41 | 6.6k |
-| 12 | mimo v2.6 flash | 27 | 0.13 | 5.6k |
-| 13 | gpt 6.1 sol medium | 46 | 0.38 | 5.6k |
-| 14 | gpt 6.2 sol high | 55 | 0.56 | 5.4k |
-| 15 | gpt 6 luna high | 21 | 0.0845 | 5.2k |
-| 16 | gpt 6.1 terra xhigh | 45 | 0.4 | 5.1k |
-| 17 | gpt 6.2 sol xhigh | 56 | 0.65 | 4.8k |
-| 18 | gpt 6.3 astra low | 43 | 0.39 | 4.7k |
-| 19 | gpt 6 luna max | 28 | 0.2 | 3.9k |
-| 20 | gpt 6.1 sol high | 50 | 0.64 | 3.9k |
-| 21 | gpt 6 luna xhigh | 23 | 0.14 | 3.8k |
-| 22 | gpt 6.2 sol max | 57 | 1.01 | 3.2k |
-| 23 | gpt 6.3 astra medium | 57 | 1.01 | 3.2k |
-| 24 | gpt 6.2 astra low | 46 | 0.66 | 3.2k |
-| 25 | gpt 6.1 sol xhigh | 52 | 0.85 | 3.2k |
-| 26 | claude haiku 5.5 low | 19 | 0.12 | 3k |
-| 27 | gpt 6.1 terra max | 51 | 0.96 | 2.7k |
-| 28 | gemini 4 neon low | 44 | 0.88 | 2.2k |
-| 29 | gemini 4 hydrogen medium | 41 | 0.8 | 2.1k |
-| 30 | gpt 6.1 sol max | 55 | 1.46 | 2.1k |
-| 31 | gpt 6.2 astra medium | 57 | 1.62 | 2k |
-| 32 | gemini 4 hydrogen low | 27 | 0.37 | 2k |
-| 33 | deepseek v4.1 flash 1214 max | 41 | 0.86 | 2k |
-| 34 | gpt 6.3 astra high | 61 | 1.95 | 1.9k |
-| 35 | claude haiku 5.5 medium | 25 | 0.34 | 1.8k |
-| 36 | gpt 6.2 astra high | 60 | 2.07 | 1.7k |
-| 37 | gemini 4 neon medium | 55 | 1.9 | 1.6k |
-| 38 | gpt 6.2 astra xhigh | 🥉 62 | 2.52 | 1.5k |
-| 39 | gpt 6.3 astra xhigh | 🥉 62 | 2.74 | 1.4k |
-| 40 | gemini 4 hydrogen high | 51 | 1.87 | 1.4k |
-| 41 | claude haiku 5.5 high | 30 | 0.66 | 1.4k |
-| 42 | claude sonnet 5.5 low | 26 | 0.51 | 1.3k |
-| 43 | minimax m4 max | 47 | 1.74 | 1.3k |
-| 44 | claude opus 5.5 low | 35 | 0.98 | 1.2k |
-| 45 | claude sonnet 5.5 medium | 31 | 0.78 | 1.2k |
-| 46 | minimax m4 low | 40 | 1.32 | 1.2k |
-| 47 | gpt 6 astra low | 43 | 1.54 | 1.2k |
-| 48 | minimax m4 medium | 41 | 1.43 | 1.2k |
-| 49 | claude haiku 5.5 xhigh | 35 | 1.09 | 1.1k |
-| 50 | claude sonnet 5.5 high | 41 | 1.64 | 1k |
-| 51 | minimax m4 high | 40 | 1.57 | 1k |
-| 52 | minimax m4 xhigh | 42 | 1.81 | 975 |
-| 53 | gemini 4 neon high | 60 | 3.74 | 963 |
-| 54 | gpt 6.2 astra max | 🥉 62 | 4.0 | 961 |
-| 55 | claude fable 5.2 low | 54 | 3.1 | 941 |
-| 56 | claude opus 5.5 medium | 48 | 2.45 | 940 |
-| 57 | gemini 4 hydrogen xhigh | 54 | 3.16 | 923 |
-| 58 | gpt 6 astra medium | 52 | 3.0 | 901 |
-| 59 | gpt 6 astra high | 55 | 3.45 | 877 |
-| 60 | amazon ergo | 38 | 1.67 | 865 |
-| 61 | claude fable 5.2 medium | 56 | 3.8 | 825 |
-| 62 | claude opus 5.5 high | 52 | 3.46 | 782 |
-| 63 | gpt 6 astra xhigh | 55 | 3.91 | 774 |
-| 64 | claude haiku 5.5 max | 37 | 1.87 | 732 |
-| 65 | gpt 6.3 astra max | 🥈 64 | 6.13 | 668 |
-| 66 | claude sonnet 5.5 xhigh | 50 | 4.09 | 611 |
-| 67 | kimi k3.1 pro | 47 | 3.68 | 600 |
-| 68 | gemini 4 neon xhigh | 🥉 62 | 6.44 | 597 |
-| 69 | qwen 4 max | 43 | 3.27 | 565 |
-| 70 | claude opus 5.5 xhigh | 58 | 6.05 | 556 |
-| 71 | gemini 4 carbon medium | 58 | 6.59 | 510 |
-| 72 | gemini 4 carbon high | 60 | 7.76 | 464 |
-| 73 | gpt 6 astra max | 57 | 7.09 | 458 |
-| 74 | claude fable 5.2 high | 🥉 62 | 9.08 | 423 |
-| 75 | gemini 4 carbon low | 54 | 7.19 | 406 |
-| 76 | muse wonder high | 41 | 4.56 | 369 |
-| 77 | gemini 4 argon high | 51 | 7.06 | 368 |
-| 78 | claude opus 5.5 max | 59 | 10.04 | 347 |
-| 79 | claude fable 5.1 low | 39 | 4.47 | 340 |
-| 80 | claude fable 5.1 medium | 43 | 5.56 | 333 |
-| 81 | claude sonnet 5.5 max | 55 | 10.02 | 302 |
-| 82 | claude fable 5.1 high | 47 | 7.54 | 293 |
-| 83 | muse wonder max | 44 | 6.95 | 279 |
-| 84 | gemini 4 argon medium | 48 | 8.63 | 267 |
-| 85 | claude fable 5.2 xhigh | 🥉 62 | 14.83 | 259 |
-| 86 | grok 4.7 low | 31 | 3.72 | 258 |
-| 87 | claude fable 5.1 xhigh | 50 | 10.85 | 230 |
-| 88 | claude fable 5.1 max | 49 | 12.99 | 185 |
-| 89 | claude fable 5.2 max | 🥇 65 | 26.54 | 159 |
-| 90 | qwen 3.8 27b low | 16 | 1.91 | 134 |
-| 91 | grok 4.7 high | 35 | 9.39 | 130 |
-| 92 | qwen 3.8 27b medium | 18 | 2.51 | 129 |
-| 93 | qwen 3.8 27b xhigh | 20 | 3.53 | 113 |
-| 94 | grok 4.7 xhigh | 35 | 12.43 | 99 |
+| 6 | gpt 6.1 sol low | 35 | 0.17 | 7.2k |
+| 7 | gpt 6.1 terra high | 43 | 0.26 | 7.1k |
+| 8 | gpt 6 luna medium | 18 | 🥈 0.0459 | 7.1k |
+| 9 | gpt 6.2 sol medium | 52 | 0.41 | 6.6k |
+| 10 | mimo v2.6 flash | 27 | 0.13 | 5.6k |
+| 11 | gpt 6.1 sol medium | 46 | 0.38 | 5.6k |
+| 12 | gpt 6.2 sol high | 55 | 0.56 | 5.4k |
+| 13 | gpt 6 luna high | 21 | 0.0845 | 5.2k |
+| 14 | gpt 6.1 terra xhigh | 45 | 0.4 | 5.1k |
+| 15 | gpt 6.2 sol xhigh | 56 | 0.65 | 4.8k |
+| 16 | gpt 6.3 astra low | 43 | 0.39 | 4.7k |
+| 17 | gpt 6 luna max | 28 | 0.2 | 3.9k |
+| 18 | gpt 6.1 sol high | 50 | 0.64 | 3.9k |
+| 19 | gpt 6 luna xhigh | 23 | 0.14 | 3.8k |
+| 20 | gpt 6.2 sol max | 57 | 1.01 | 3.2k |
+| 21 | gpt 6.3 astra medium | 57 | 1.01 | 3.2k |
+| 22 | gpt 6.2 astra low | 46 | 0.66 | 3.2k |
+| 23 | gpt 6.1 sol xhigh | 52 | 0.85 | 3.2k |
+| 24 | claude haiku 5.5 low | 19 | 0.12 | 3k |
+| 25 | gpt 6.1 terra max | 51 | 0.96 | 2.7k |
+| 26 | gemini 4 neon low | 44 | 0.88 | 2.2k |
+| 27 | gemini 4 hydrogen medium | 41 | 0.8 | 2.1k |
+| 28 | gpt 6.1 sol max | 55 | 1.46 | 2.1k |
+| 29 | gpt 6.2 astra medium | 57 | 1.62 | 2k |
+| 30 | gemini 4 hydrogen low | 27 | 0.37 | 2k |
+| 31 | deepseek v4.1 flash 1214 max | 41 | 0.86 | 2k |
+| 32 | gpt 6.3 astra high | 61 | 1.95 | 1.9k |
+| 33 | claude haiku 5.5 medium | 25 | 0.34 | 1.8k |
+| 34 | gpt 6.2 astra high | 60 | 2.07 | 1.7k |
+| 35 | gemini 4 neon medium | 55 | 1.9 | 1.6k |
+| 36 | gpt 6.2 astra xhigh | 🥉 62 | 2.52 | 1.5k |
+| 37 | gpt 6.3 astra xhigh | 🥉 62 | 2.74 | 1.4k |
+| 38 | gemini 4 hydrogen high | 51 | 1.87 | 1.4k |
+| 39 | claude haiku 5.5 high | 30 | 0.66 | 1.4k |
+| 40 | claude sonnet 5.5 low | 26 | 0.51 | 1.3k |
+| 41 | minimax m4 max | 47 | 1.74 | 1.3k |
+| 42 | claude opus 5.5 low | 35 | 0.98 | 1.2k |
+| 43 | claude sonnet 5.5 medium | 31 | 0.78 | 1.2k |
+| 44 | minimax m4 low | 40 | 1.32 | 1.2k |
+| 45 | gpt 6 astra low | 43 | 1.54 | 1.2k |
+| 46 | minimax m4 medium | 41 | 1.43 | 1.2k |
+| 47 | claude haiku 5.5 xhigh | 35 | 1.09 | 1.1k |
+| 48 | claude sonnet 5.5 high | 41 | 1.64 | 1k |
+| 49 | minimax m4 high | 40 | 1.57 | 1k |
+| 50 | minimax m4 xhigh | 42 | 1.81 | 975 |
+| 51 | gemini 4 neon high | 60 | 3.74 | 963 |
+| 52 | gpt 6.2 astra max | 🥉 62 | 4.0 | 961 |
+| 53 | claude fable 5.2 low | 54 | 3.1 | 941 |
+| 54 | claude opus 5.5 medium | 48 | 2.45 | 940 |
+| 55 | gemini 4 hydrogen xhigh | 54 | 3.16 | 923 |
+| 56 | gpt 6 astra medium | 52 | 3.0 | 901 |
+| 57 | gpt 6 astra high | 55 | 3.45 | 877 |
+| 58 | amazon ergo | 38 | 1.67 | 865 |
+| 59 | claude fable 5.2 medium | 56 | 3.8 | 825 |
+| 60 | claude opus 5.5 high | 52 | 3.46 | 782 |
+| 61 | gpt 6 astra xhigh | 55 | 3.91 | 774 |
+| 62 | claude haiku 5.5 max | 37 | 1.87 | 732 |
+| 63 | gpt 6.3 astra max | 🥈 64 | 6.13 | 668 |
+| 64 | claude sonnet 5.5 xhigh | 50 | 4.09 | 611 |
+| 65 | kimi k3.1 pro | 47 | 3.68 | 600 |
+| 66 | gemini 4 neon xhigh | 🥉 62 | 6.44 | 597 |
+| 67 | qwen 4 max | 43 | 3.27 | 565 |
+| 68 | claude opus 5.5 xhigh | 58 | 6.05 | 556 |
+| 69 | gemini 4 carbon medium | 58 | 6.59 | 510 |
+| 70 | gemini 4 carbon high | 60 | 7.76 | 464 |
+| 71 | gpt 6 astra max | 57 | 7.09 | 458 |
+| 72 | claude fable 5.2 high | 🥉 62 | 9.08 | 423 |
+| 73 | gemini 4 carbon low | 54 | 7.19 | 406 |
+| 74 | muse wonder high | 41 | 4.56 | 369 |
+| 75 | gemini 4 argon high | 51 | 7.06 | 368 |
+| 76 | claude opus 5.5 max | 59 | 10.04 | 347 |
+| 77 | claude sonnet 5.5 max | 55 | 10.02 | 302 |
+| 78 | muse wonder max | 44 | 6.95 | 279 |
+| 79 | gemini 4 argon medium | 48 | 8.63 | 267 |
+| 80 | claude fable 5.2 xhigh | 🥉 62 | 14.83 | 259 |
+| 81 | grok 4.7 low | 31 | 3.72 | 258 |
+| 82 | claude fable 5.2 max | 🥇 65 | 26.54 | 159 |
+| 83 | qwen 3.8 27b low | 16 | 1.91 | 134 |
+| 84 | grok 4.7 high | 35 | 9.39 | 130 |
+| 85 | qwen 3.8 27b medium | 18 | 2.51 | 129 |
+| 86 | qwen 3.8 27b xhigh | 20 | 3.53 | 113 |
+| 87 | grok 4.7 xhigh | 35 | 12.43 | 99 |
 
 ## Where the Numbers Come From
 
@@ -225,7 +211,7 @@ Compare models within the same index version; scores from different versions are
 
 The selected model variants and their verified Artificial Analysis values are stored in `data.json`.
 Model names are shortened for readability. Reasoning settings such as `low`, `medium`, `high`, `xhigh`, and `max` identify separate variants;
-the Claude Opus 5.5, Sonnet 5.5, Fable 5.1, and Fable 5.2 entries use the source's default fallback configuration.
+the Claude Opus 5.5, Sonnet 5.5, and Fable 5.2 entries use the source's default fallback configuration.
 This project does not run those benchmarks or automatically refresh the inputs from the source.
 
 ## How This Project Ranks Models
