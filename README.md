@@ -155,38 +155,6 @@ Current exponent: `2`
 | 67 | grok 4.7 high | 33 | 11.31 | 96 |
 | 68 | grok 4.7 xhigh | 34 | 14.89 | 78 |
 
-## Awaiting Benchmark Data
-
-These variants lack a complete Intelligence and Cost per task pair for the current index.
-
-| Model / Agent | Intelligence | Cost per task |
-| --- | ---: | ---: |
-| gemini 4 argon high | N/A | N/A |
-| gemini 4 argon medium | N/A | N/A |
-| gpt 6.1 sol max | N/A | N/A |
-| gpt 6.1 sol xhigh | N/A | N/A |
-| gpt 6.1 sol high | N/A | N/A |
-| gpt 6.1 sol medium | N/A | N/A |
-| gpt 6.1 sol low | N/A | N/A |
-| gpt 6.2 astra max | N/A | N/A |
-| gpt 6.2 astra xhigh | N/A | N/A |
-| gpt 6.2 astra high | N/A | N/A |
-| gpt 6.2 astra medium | N/A | N/A |
-| gpt 6.2 astra low | N/A | N/A |
-| gpt 6 astra max | N/A | N/A |
-| gpt 6 astra xhigh | N/A | N/A |
-| gpt 6 astra high | N/A | N/A |
-| gpt 6 astra medium | N/A | N/A |
-| gpt 6 astra low | N/A | N/A |
-| kimi k3.1 pro high | N/A | N/A |
-| minimax m4 xhigh | N/A | N/A |
-| minimax m4 high | N/A | N/A |
-| minimax m4 medium | N/A | N/A |
-| muse glimmer 1.5 xhigh | 31 | N/A |
-| qwen 3.8 27b xhigh | N/A | N/A |
-| qwen 3.8 27b medium | N/A | N/A |
-| qwen 3.8 27b low | N/A | N/A |
-
 ## Where the Numbers Come From
 
 The [Artificial Analysis model leaderboard](https://artificialanalysis.ai/leaderboards/models) is the source of the Intelligence and Cost per task inputs in these tables.
@@ -239,7 +207,7 @@ Cost per task must be positive. Exponents must be positive and may be fractional
 Requires Python 3.10 or later, with no external packages.
 
 1. Check each exact model variant on Artificial Analysis and use the same Intelligence Index version for all entries. Record the displayed Intelligence and Cost per task in USD; do not substitute token pricing for Cost per task.
-2. Edit the `models` array in `data.json`. Each entry contains `name` (text), `intelligence` (a nonnegative number), and `cost_per_task` (a positive number). Keep variants with missing values in `unranked`, omitting unavailable fields. Move them to `models` once both values are verified. Set `source.updated_on` (YYYY-MM-DD) when adding models or updating values. Update `source.intelligence_index_version` and `source.verified_on` after verifying the complete snapshot.
+2. Edit the `models` array in `data.json`. Each entry contains `name` (text), `intelligence` (a nonnegative number), and `cost_per_task` (a positive number). Include only variants with both values verified. Set `source.updated_on` (YYYY-MM-DD) when adding models or updating values. Update `source.intelligence_index_version` and `source.verified_on` after verifying the complete snapshot.
 3. Adjust `exponents.light` and `exponents.heavy` as needed. Their defaults are 2 and 10. Heavy-task scores are additionally divided by one billion.
 4. Regenerate README.md, then inspect both tables:
 
