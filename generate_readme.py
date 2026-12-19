@@ -38,13 +38,18 @@ def generate(data):
     if not isinstance(models, list):
         raise ValueError("models must be a list")
     names = set()
-    for model in models:
+    unranked = data.get("unranked", [])
+    for model in models + unranked:
         name = model["name"]
         if not isinstance(name, str) or not name.strip() or name in names:
             raise ValueError("Model names must be nonempty, unique strings")
         if re.search(r"\bnon[\W_]*reasoning\b", name, re.IGNORECASE):
             raise ValueError(f"Non-reasoning variants are excluded from the rankings: {name}")
+        if name.split()[-1].lower() not in {"low", "medium", "high", "xhigh", "max"}:
+            raise ValueError(f"Unsupported or missing reasoning effort: {name}")
         names.add(name)
+    for model in models:
+        name = model["name"]
         number(model["intelligence"], f"{name}.intelligence", allow_zero=True)
         number(model["cost_per_task"], f"{name}.cost_per_task")
 
@@ -71,7 +76,7 @@ def generate(data):
 ![Decorative abstract chart with glowing curves; no real data is represented.](assets/ai-agent-rankings.png)
 
 Compare user-selected AI models and agents for light and heavy tasks.
-Non-reasoning variants are excluded from these rankings.
+Only reasoning variants with a documented effort of `low`, `medium`, `high`, `xhigh`, or `max` are ranked.
 
 """]
     for kind, title in (("heavy", "Heavy Tasks"), ("light", "Light Tasks")):
@@ -102,6 +107,21 @@ Non-reasoning variants are excluded from these rankings.
                 "| ---: | --- | ---: | ---: | ---: |",
                 "", "No data has been supplied yet.",
             ])
+        sections.append("\n".join(lines))
+    if unranked:
+        lines = ["## Awaiting Benchmark Data", "",
+                 "These variants lack a complete Intelligence and Cost per task pair for the current index.", "",
+                 "| Model / Agent | Intelligence | Cost per task |", "| --- | ---: | ---: |"]
+        for model in unranked:
+            intelligence = model.get("intelligence", "N/A")
+            cost = model.get("cost_per_task", "N/A")
+            if "intelligence" in model:
+                number(intelligence, "unranked.intelligence", allow_zero=True)
+            if "cost_per_task" in model:
+                number(cost, "unranked.cost_per_task")
+            if "intelligence" in model and "cost_per_task" in model:
+                raise ValueError(f"Move complete variant to models: {model['name']}")
+            lines.append(f"| {cell(model['name'])} | {intelligence} | {cost} |")
         sections.append("\n".join(lines))
     sections.append(f"""## Where the Numbers Come From
 
@@ -151,7 +171,7 @@ Cost per task must be positive. Exponents must be positive and may be fractional
 Requires Python 3.10 or later, with no external packages.
 
 1. Check each exact model variant on Artificial Analysis and use the same Intelligence Index version for all entries. Record the displayed Intelligence and Cost per task in USD; do not substitute token pricing for Cost per task.
-2. Edit the `models` array in `data.json`. Each entry contains `name` (text), `intelligence` (a nonnegative number), and `cost_per_task` (a positive number). Set `source.updated_on` (YYYY-MM-DD) when adding models or updating values. Update `source.intelligence_index_version` and `source.verified_on` after verifying the complete snapshot.
+2. Edit the `models` array in `data.json`. Each entry contains `name` (text), `intelligence` (a nonnegative number), and `cost_per_task` (a positive number). Keep variants with missing values in `unranked`, omitting unavailable fields. Move them to `models` once both values are verified. Set `source.updated_on` (YYYY-MM-DD) when adding models or updating values. Update `source.intelligence_index_version` and `source.verified_on` after verifying the complete snapshot.
 3. Adjust `exponents.light` and `exponents.heavy` as needed. Their defaults are 2 and 10. Heavy-task scores are additionally divided by one billion.
 4. Regenerate README.md, then inspect both tables:
 
